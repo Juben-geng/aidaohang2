@@ -1,0 +1,14 @@
+[
+  {
+    "title": "ChatGPT",
+    "url": "https://chat.openai.com/",
+    "description": "OpenAI ChatGPT",
+    "category": "聊天"
+  },
+  {
+    "title": "Hugging Face",
+    "url": "https://huggingface.co/",
+    "description": "模型与数据集",
+    "category": "模型"
+  }
+]
